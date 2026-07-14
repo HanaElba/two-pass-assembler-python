@@ -1,0 +1,4 @@
+Error : Invalid Operation
+PC    : 000000
+Line  : line 1
+Detail: Unknown opcode: H
